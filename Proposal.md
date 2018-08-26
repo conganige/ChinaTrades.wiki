@@ -6,7 +6,14 @@ We have picked international trade as our area of concentration because internat
 
 ## Data
 
-There are many sources of international trade data and country specific factors available. Some useful sources are shown below. We also show the types of data we found at those sites. o https://wits.worldbank.org - import and export data o http://fta.mofcom.gov.cn/english/index.shtml - countries with trade agreements with China o http://unctad.org/en/Pages/statistics.aspx o http://databank.worldbank.org/data/reports.aspx?source=2&series=NY.GDP.PCAP.CD&country=# - GDP, tariff rates, conflict and fragility, foreign direct investments, current account balance o http://info.worldbank.org/governance/wgi/#home - Worldwide governance indicator, measures for voice and accountability, political stability and absence of violence, government effectiveness, regulatory quality, rule of law, control of corruption o https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm - WTO membership
+There are many sources of international trade data and country specific factors available. Some useful sources are shown below. We also show the types of data we found at those sites.
+
+* https://wits.worldbank.org - import and export data
+* http://fta.mofcom.gov.cn/english/index.shtml - countries with trade agreements with China
+* http://unctad.org/en/Pages/statistics.aspx
+* http://databank.worldbank.org/data/reports.aspx?source=2&series=NY.GDP.PCAP.CD&country=# GDP, tariff rates, conflict and fragility, foreign direct investments, current account balance
+* http://info.worldbank.org/governance/wgi/#home - Worldwide governance indicator, measures for voice and accountability, political stability and absence of violence, government effectiveness, regulatory quality, rule of law, control of corruption
+* https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm - WTO membership
 
 ## Methodology
 
@@ -19,3 +26,5 @@ We will build a model in python to characterize countries’ trade balances, eit
 ## Questions and avenues of exploration
 
 For this project, we need to examine different free trade agreement that countries made with China and document the similarities and discrepancies between different trade documents. Also, we need to evaluate the importance of different countries’ GDPs, tariff rates, conflict and fragility, foreign direct investments, current account balances and take these factors into consideration to classify the characteristics of different trade balances with China. Moreover, we will look into how WTO membership and policies affect trade with China. We will examine if China’s admittance into the WTO in the end of 2001 impacted China’s trade with its trade partners. We will explore if the partner countries’ WTO membership status affects trade with China as well.
+
+***
