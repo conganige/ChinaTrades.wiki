@@ -1,4 +1,4 @@
-# ## ### **Predicting countries’ trade imbalances with China**
+# **Predicting countries’ trade imbalances with China**
 
 Hi there! We want to start off by introducing our members: Rangana Fernando, Zhaorong(Viola) Zhang and Laura Thayn. Laura will be the project coordinator of our team.
 
